@@ -4,7 +4,8 @@ Static one-page site. No build step — just upload these files.
 
 ## Files
 - `index.html` — the page (Deep Violet design)
-- `assets/ultraviolet-mark.png` — logo / favicon
+- `assets/ultraviolet-mark.png` — logo (touch icon, structured data, fallback for old browsers)
+- `assets/favicon.png` — the small 96 px tab icon
 - `assets/ultraviolet-mark.webp` — the same logo, lighter; the page uses it and falls back to the PNG
 - `assets/app-icon.png` — the app's App Store icon (192 px), shown in the app card
 - `assets/og-image.jpg` — the 1200x630 picture shown when the site is shared; made from `assets/og-image.html`
