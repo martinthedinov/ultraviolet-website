@@ -216,6 +216,8 @@
   html{scroll-behavior:smooth}
   body{font-family:var(--sans);color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;line-height:1.5}
   a{color:inherit;text-decoration:none}
+  /* the logo is served as WebP with the PNG as fallback; the wrapper must not affect layout */
+  picture{display:contents}
   .wrap{max-width:1180px;margin:0 auto;padding:0 32px}
   .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--violet)}
   .spectrum{height:3px;border-radius:3px;background:linear-gradient(90deg,var(--pink),var(--violet),var(--indigo))}
@@ -378,7 +380,7 @@
 
 <nav aria-label="Main">
   <div class="wrap nav-in">
-    <a class="brand" href="#"><img src="assets/ultraviolet-mark.png" alt="" width="30" height="30" />ultraviolet</a>
+    <a class="brand" href="#"><picture><source srcset="assets/ultraviolet-mark.webp" type="image/webp" /><img src="assets/ultraviolet-mark.png" alt="" width="30" height="30" /></picture>ultraviolet</a>
     <div class="nav-links">
       <a href="#app">The app</a>
       <a href="#what">What we do</a>
@@ -392,7 +394,7 @@
 </nav>
 
 <header class="hero" data-screen-label="A · Hero">
-  <img class="hero-mark" src="assets/ultraviolet-mark.png" alt="" width="512" height="512" />
+  <picture><source srcset="assets/ultraviolet-mark.webp" type="image/webp" /><img class="hero-mark" src="assets/ultraviolet-mark.png" alt="" width="512" height="512" /></picture>
   <div class="wrap hero-in">
     <span class="eyebrow" style="color:var(--violet-bright)">Metabolic intelligence platform</span>
     <h1>Make metabolic health <em>predictable.</em></h1>
@@ -652,7 +654,7 @@
 
 <footer>
   <div class="wrap foot-in">
-    <a class="brand" href="#"><img src="assets/ultraviolet-mark.png" alt="" width="24" height="24" style="width:24px;height:24px" />ultraviolet</a>
+    <a class="brand" href="#"><picture><source srcset="assets/ultraviolet-mark.webp" type="image/webp" /><img src="assets/ultraviolet-mark.png" alt="" width="24" height="24" style="width:24px;height:24px" /></picture>ultraviolet</a>
     <span style="opacity:.7">© 2026 Ultraviolet Technologies Ltd.</span>
     <div class="right">
       <a href="https://apps.apple.com/app/id6812762320">Get the app</a>
