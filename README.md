@@ -5,9 +5,12 @@ Static one-page site. No build step — just upload these files.
 ## Files
 - `index.html` — the page (Deep Violet design)
 - `assets/ultraviolet-mark.png` — logo / favicon
+- `assets/app-icon.png` — the app's App Store icon (192 px), shown in the app card
+- `assets/og-image.jpg` — the 1200x630 picture shown when the site is shared; made from `assets/og-image.html`
 - `CNAME` — custom domain (tryultraviolet.com, apex)
 - `.nojekyll` — serve files as-is (no Jekyll processing)
 - `robots.txt`, `sitemap.xml` — basic SEO
+- `llms.txt` — a short plain-text summary of Ultraviolet for AI answer engines
 - Contact links use jona@tryultraviolet.com
 
 ## Publish (web upload, no command line)
@@ -37,4 +40,17 @@ Delete any GoDaddy "Forwarding" / parked-domain records on @ or www first, or th
 DNS takes 10 min–24 h. GitHub then auto-issues the HTTPS certificate.
 
 ## Editing later
-`index.html` is plain HTML/CSS — edit directly. The Privacy link is a `#` placeholder; point it at a real page when ready.
+`index.html` is plain HTML/CSS: edit directly.
+
+- **Get the app** buttons go to the App Store page of Ultraviolet: Glucose Coach
+  (`https://apps.apple.com/app/id6812762320`). The same id is in the `apple-itunes-app` tag in the
+  head, which shows Safari's app banner on iPhone.
+- **Privacy, Terms and Support** link to the pages the app itself uses, on
+  `demo-dashboard.tryultraviolet.com`.
+- **FAQ**: the questions are written twice, once in the visible FAQ section and once in the
+  `application/ld+json` block in the head (structured data that search and answer engines read).
+  Keep the two word for word the same.
+- **When the copy changes**: update `dateModified` in the `ld+json` block, `<lastmod>` in
+  `sitemap.xml`, and `llms.txt` if a fact in it changed (price, sensors, platforms).
+- **Share picture**: edit `assets/og-image.html`, open it in a browser window sized 1200x630 and
+  save a screenshot over `assets/og-image.jpg` (keep it under 300 KB so chat apps show it).

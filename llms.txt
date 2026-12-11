@@ -1,0 +1,39 @@
+# Ultraviolet
+
+> Ultraviolet is a metabolic health company. It makes Ultraviolet: Glucose Coach, an iPhone app that builds a digital twin of your glucose from continuous glucose monitor (CGM) data and forecasts where your glucose is heading, and a metabolic intelligence platform for longevity and wellness clinics.
+
+## The app: Ultraviolet: Glucose Coach
+
+- Available for iPhone on the App Store: https://apps.apple.com/app/id6812762320
+- Glucose digital twin: simulate different meals and compare how high your glucose might rise and how long it could take to settle.
+- Glucose forecasting: see where your glucose is heading, with forecasts that update with every reading.
+- Automatic meal detection: spot likely meals in your glucose data, even when you forget to log them.
+- Personal coach: ask questions and get answers based on your own readings.
+- Apple Health integration: see how glucose patterns line up with sleep, steps, heart rate and heart rate variability.
+- Clear explanations: understand what shapes your forecast and what measures like time in range mean.
+- Sensors: most core features need a continuous glucose monitor (CGM). Ultraviolet supports Dexcom and Abbott FreeStyle sensors. Support for more sensors is in development.
+- Price: free to download. Every feature is free for the first 7 days. After that the app needs a monthly or annual subscription, billed through your Apple Account.
+- Android: not available yet. An Android version is in development.
+- For adults aged 18 or over.
+- Ultraviolet is a wellness product, not a medical device. It does not diagnose, treat, cure or prevent any disease. Never use its estimates for diagnosis, insulin dosing or other treatment decisions.
+- Data: Ultraviolet does not sell personal data and does not share it with advertisers or data brokers. The app contains no third-party advertising or tracking. You can export your data or delete your account in the app, under Settings.
+
+## The platform for clinics and partners
+
+- Unify: CGM, wearables, labs and clinical records connected into a single record.
+- Predict: glucose forecasting personalised to each patient.
+- Simulate: a what-if engine that models how each intervention moves the metrics, with transparent reasoning.
+- For longevity and wellness clinics, and for technology partners who want to license the forecasting and simulation through an API.
+- To request access or book a demo, email jona@tryultraviolet.com.
+
+## Links
+
+- [Website](https://tryultraviolet.com/): the app, the clinic platform and frequently asked questions
+- [App Store](https://apps.apple.com/app/id6812762320): get Ultraviolet: Glucose Coach
+- [Support](https://demo-dashboard.tryultraviolet.com/support): help with the app, subscriptions and account deletion
+- [Privacy Policy](https://demo-dashboard.tryultraviolet.com/privacy)
+- [Terms of Use](https://demo-dashboard.tryultraviolet.com/terms)
+
+## Company
+
+Ultraviolet Technologies Ltd.
